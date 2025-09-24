@@ -45,7 +45,7 @@ A comprehensive apartment and community management solution built with Next.js 1
 
 3. **Set up environment variables**
    ```bash
-   cp .env.example .env.local
+   cp .env.copy .env
    # Edit .env.local with your configuration
    ```
 
